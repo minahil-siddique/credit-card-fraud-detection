@@ -2,7 +2,7 @@
 
 284,807 real card transactions, only 492 of them fraud. A model that answers "not fraud" every single time scores **99.8% accuracy** and catches nothing. This project shows why accuracy lies on imbalanced data, what actually fixes it, and turns the result into a review queue a fraud analyst could use.
 
-**Live demo:** _coming soon_ · **Stack:** Python, pandas, scikit-learn, imbalanced-learn (SMOTE), Streamlit
+**Live demo:** [https://minahil-fraud-detector.streamlit.app](https://minahil-fraud-detector.streamlit.app) · **Stack:** Python, pandas, scikit-learn, imbalanced-learn (SMOTE), Streamlit
 
 ![App: review queue with frauds caught, false alarms and money saved](docs/app_review_queue.jpg)
 
